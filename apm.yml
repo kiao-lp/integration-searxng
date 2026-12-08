@@ -1,0 +1,9 @@
+{
+  "name": "courtier-searxng",
+  "version": "0.1.0",
+  "description": "Client du courtier HTTP pour searxng",
+  "targets": [
+    "codex",
+    "claude"
+  ]
+}

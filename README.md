@@ -4,7 +4,7 @@ document:
   role: PRIMARY_SOURCE
 ---
 
-# courtier-searxng
+# SearXNG · accès contrôlé
 
 Instance SearXNG désignée, recherche, filtres/moteurs et pages bornés.
 

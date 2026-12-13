@@ -1,9 +1,9 @@
 ---
-name: courtier-searxng
+name: managed-searxng
 description: Utiliser searxng via le socket M3 pour les opérations accordées au profil.
 ---
 
-# courtier-searxng
+# SearXNG · accès contrôlé
 
 Depuis la racine de ce skill, appelle le client avec une opération et une ressource JSON.
 

@@ -1,7 +1,7 @@
 {
-  "name": "courtier-searxng",
-  "version": "0.1.0",
-  "description": "Client du courtier HTTP pour searxng",
+  "name": "managed-searxng",
+  "version": "0.2.0",
+  "description": "SearXNG · accès contrôlé. Client du courtier HTTP pour searxng.",
   "targets": [
     "codex",
     "claude"
